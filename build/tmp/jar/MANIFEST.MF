@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Specification-Title: worldgen_guard
+Specification-Vendor: Denlille
+Specification-Version: 1
+Implementation-Title: Worldgen Guard
+Implementation-Version: 0.1.0-1.20.1
+Implementation-Vendor: Denlille
+Implementation-Timestamp: 2026-05-10T21:53:12+0200
+MixinConfigs: worldgen_guard.mixins.json
+

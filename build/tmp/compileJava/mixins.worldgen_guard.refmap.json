@@ -1,0 +1,32 @@
+{
+  "mappings": {
+    "net/denlille/worldgen_guard/mixin/BlockEntityMixin": {
+      "setChanged()V": "Lnet/minecraft/world/level/block/entity/BlockEntity;m_6596_()V"
+    },
+    "net/denlille/worldgen_guard/mixin/ChunkGeneratorMixin": {
+      "applyBiomeDecoration(Lnet/minecraft/world/level/WorldGenLevel;Lnet/minecraft/world/level/chunk/ChunkAccess;Lnet/minecraft/world/level/StructureManager;)V": "Lnet/minecraft/world/level/chunk/ChunkGenerator;m_213609_(Lnet/minecraft/world/level/WorldGenLevel;Lnet/minecraft/world/level/chunk/ChunkAccess;Lnet/minecraft/world/level/StructureManager;)V"
+    },
+    "net/denlille/worldgen_guard/mixin/BlockMixin": {
+      "dropResources(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelAccessor;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/entity/BlockEntity;)V": "Lnet/minecraft/world/level/block/Block;m_49892_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelAccessor;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/entity/BlockEntity;)V"
+    },
+    "net/denlille/worldgen_guard/mixin/WorldgenLoggerMixin": {
+      "getBlockState(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;": "Lnet/minecraft/world/level/Level;m_8055_(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;"
+    }
+  },
+  "data": {
+    "searge": {
+      "net/denlille/worldgen_guard/mixin/BlockEntityMixin": {
+        "setChanged()V": "Lnet/minecraft/world/level/block/entity/BlockEntity;m_6596_()V"
+      },
+      "net/denlille/worldgen_guard/mixin/ChunkGeneratorMixin": {
+        "applyBiomeDecoration(Lnet/minecraft/world/level/WorldGenLevel;Lnet/minecraft/world/level/chunk/ChunkAccess;Lnet/minecraft/world/level/StructureManager;)V": "Lnet/minecraft/world/level/chunk/ChunkGenerator;m_213609_(Lnet/minecraft/world/level/WorldGenLevel;Lnet/minecraft/world/level/chunk/ChunkAccess;Lnet/minecraft/world/level/StructureManager;)V"
+      },
+      "net/denlille/worldgen_guard/mixin/BlockMixin": {
+        "dropResources(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelAccessor;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/entity/BlockEntity;)V": "Lnet/minecraft/world/level/block/Block;m_49892_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelAccessor;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/entity/BlockEntity;)V"
+      },
+      "net/denlille/worldgen_guard/mixin/WorldgenLoggerMixin": {
+        "getBlockState(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;": "Lnet/minecraft/world/level/Level;m_8055_(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;"
+      }
+    }
+  }
+}
