@@ -11,6 +11,12 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+// Tracks "we are inside chunk decoration on this thread" via a ThreadLocal flag.
+// HEAD sets, RETURN clears. If applyBiomeDecoration THROWS, the RETURN inject is
+// never reached and the flag stays TRUE on that worker until its next decoration
+// resets it. Real-world impact is minor (workers mostly handle worldgen only),
+// but a proper try/finally would require MixinExtras 0.4+ (@WrapMethod), which
+// is not yet bundled by Forge 1.20.1 at the time of writing.
 @Mixin(value = ChunkGenerator.class, priority = 800)
 public abstract class ChunkGeneratorMixin {
 
